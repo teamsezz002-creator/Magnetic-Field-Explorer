@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Magnetic Field Explorer",
+  "description": "An interactive classroom-style physics simulator for exploring magnetic fields around a current-carrying wire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
